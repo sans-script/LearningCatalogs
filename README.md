@@ -1,6 +1,6 @@
 # Learning Catalogs
 
-Curated, structured training catalogs from technology providers, built to make official learning resources easier to browse, compare, organize, and archive as PDFs.
+Curated, structured training catalogs from Google Skills, Microsoft Learn, and NVIDIA Deep Learning Institute, built to make official learning resources easier to browse, compare, organize, and archive as PDFs.
 
 ## Providers
 
